@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+.DS_Store
+Thumbs.db
+
+# Tutorial / reference material kept locally, not in the repo
+R Package Documentation Steps.html
+R Package Documentation Steps_files/
